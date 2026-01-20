@@ -9,10 +9,14 @@ function App() {
     <div className="App">
       <HW1 />
       <HW2 />
+<<<<<<< HEAD
       <HW3 />
+=======
+      {/*<HW3 />*/}
+>>>>>>> 3f731f593ce4f85ce7eb3998f085fc544a770a7c
       {/*<HW4 />*/}
     </div>
   );
 }
-
+ 
 export default App;
